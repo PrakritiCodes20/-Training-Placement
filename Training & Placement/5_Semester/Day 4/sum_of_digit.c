@@ -1,0 +1,1 @@
+// sum of the digit of the number until it is a single digit

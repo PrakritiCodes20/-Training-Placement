@@ -1,0 +1,107 @@
+Access Specifiers in Java
+
+What are Access Specifiers?
+
+Access specifiers define karte hain ki class ke members (variables, methods, constructors) ko kaha se access kiya ja sakta hai.
+
+Simple words:
+Kaun access kar sakta hai aur kaha se — ye control karte hain.
+
+Types of Access Specifiers in Java
+
+Java me 4 types hote hain:
+
+1️⃣ public
+2️⃣ private
+3️⃣ protected
+4️⃣ default (no keyword)
+
+1.  Public
+
+Meaning: Public members ko **kisi bhi class se, kisi bhi package se access kiya ja sakta hai**.
+Example
+class Student {
+public int marks;
+}
+
+public class Main {
+public static void main(String[] args) {
+Student s = new Student();
+s.marks = 90; // accessible everywhere
+System.out.println(s.marks);
+}
+}
+Explanation
+
+- `marks` public hai
+- Isliye har jagah access ho sakta hai
+
+No restriction 2. Private
+
+Meaning: Private members **sirf same class ke andar hi access ho sakte hain**.
+
+Example
+class Student {
+private int marks;
+
+    public void setMarks(int m){
+        marks = m;
+    }
+
+    public int getMarks(){
+        return marks;
+    }
+
+}
+
+public class Main {
+public static void main(String[] args) {
+Student s = new Student();
+
+        s.setMarks(85);
+        System.out.println(s.getMarks());
+    }
+
+}
+Explanation:-
+
+- `marks` private hai → direct access nahi ho sakta
+- Getter/Setter use karna padega
+
+Data hiding hota hai (Encapsulation)
+
+3.  Protected
+
+Meaning:
+
+Protected members **same package + subclass (inheritance) me access ho sakte hain**.
+
+Example
+class Parent {
+protected int x;
+}
+
+class Child extends Parent {
+void show(){
+x = 10; // accessible in child class
+System.out.println(x);
+}
+}
+Explanation:-
+
+- `x` protected hai
+- Same package me accessible
+- Child class me bhi accessible
+
+4. Default (No Modifier)
+
+Meaning: Default access ka matlab hai **sirf same package ke andar access ho sakta hai**.
+Example
+class Student {
+int marks; // default access
+}
+
+## Explanation
+
+- Same package me accessible
+- Different package me access nahi

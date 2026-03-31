@@ -1,0 +1,21 @@
+ // Date :- 16 march 2026
+ 1) a) H.W :- STL in C++ from geekforgeeks
+    b) access specifier
+    c) design pattern :- singelton(with code) , mvc 
+ 2)  Abstraction and Encapsulation
+ 3) example :- discuss points:-  class Employee {
+                                    // member variable(data)
+                                    // construction :- default , parameterized , non parameterized  , 
+                                    //preferrable :- parameterized
+                                    // member function (behaviour)
+                                }
+4) Data hiding :- preferences order 
+                  1) public
+                  2) default(package(folder) protecte)
+                  3)protected(only for child class)
+                  4) private
+4) id encapsulation and abstraction 100% is worth
+5) Can we take constructor private
+6) MVC(modelling(member variable , constructor, member function ) , view(html css js) , controlled)
+7) Singelton design pattern :- a) design pattern :- it help developer to develop any lerge task it is divided into
+                                some types singelton, mvc, factorty

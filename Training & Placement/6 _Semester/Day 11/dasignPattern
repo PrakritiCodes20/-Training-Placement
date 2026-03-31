@@ -1,0 +1,169 @@
+Design Patterns in Software Engineering
+What is Design Pattern?
+
+Design Pattern ek proven solution (ready idea) hota hai jo commonly software design problems ko solve karne ke liye use hota hai.
+
+Simple words:
+Bar-bar aane wali problems ke liye best practice / reusable solution = Design Pattern
+
+Why use Design Patterns?
+
+Code ko:
+
+1 Reusable banata hai
+2 Maintainable banata hai
+3 Flexible banata hai
+4 Easy to understand banata hai
+Types of Design Patterns
+
+1️ Creational (Object creation)
+2️ Structural (Structure design)
+3️ Behavioral (Object interaction)
+
+1 MVC Design Pattern
+
+What is MVC?
+
+MVC = Model + View + Controller
+
+Ye ek architecture pattern hai jo application ko 3 parts me divide karta hai
+
+Components
+
+1 Model
+Data aur business logic handle karta hai
+
+2 View
+UI (jo user dekhta hai)
+3 Controller
+Model aur View ke beech connection banata hai
+
+Flow (Simple)
+User → Controller → Model → Controller → View → User
+
+Real Life Example
+Restaurant system:
+
+1 Model → Kitchen (food prepare karta hai)
+2 View → Plate (food show hota hai)
+3 Controller → Waiter (order leke kitchen tak pahuchata hai)
+
+MVC Example (Java)
+// Model
+class Student {
+private String name;
+
+    public void setName(String name){
+        this.name = name;
+    }
+
+    public String getName(){
+        return name;
+    }
+
+}
+
+// View
+class StudentView {
+public void printDetails(String name){
+System.out.println("Student Name: " + name);
+}
+}
+
+// Controller
+class StudentController {
+
+    private Student model;
+    private StudentView view;
+
+    public StudentController(Student model, StudentView view){
+        this.model = model;
+        this.view = view;
+    }
+
+    public void setStudentName(String name){
+        model.setName(name);
+    }
+
+    public void updateView(){
+        view.printDetails(model.getName());
+    }
+
+}
+
+// Main
+public class Main {
+public static void main(String[] args){
+
+        Student model = new Student();
+        StudentView view = new StudentView();
+
+        StudentController controller = new StudentController(model, view);
+
+        controller.setStudentName("Rahul");
+        controller.updateView();
+
+    }
+
+}
+Explanation
+
+1 Model → Data store kar raha hai
+2 View → Data show kar raha hai
+3 Controller → dono ko connect kar raha hai
+
+Code clean aur organized ho jata hai
+
+2 Singleton Design Pattern
+
+What is Singleton?
+
+Singleton pattern ensure karta hai ki:
+
+Class ka sirf ek hi object banega
+Aur wahi object har jagah use hoga
+
+Real Life Example
+
+ATM machine / Printer:
+
+1 System me ek hi instance hota hai
+2 Sab users usi ko use karte hain
+
+Key Points
+
+✔ Constructor private hota hai
+✔ Static object banate hain
+✔ Ek method se object return karte hain
+
+Singleton Example (Java)
+
+class Singleton {
+
+    private static Singleton instance;
+
+    // private constructor
+    private Singleton() {}
+
+    public static Singleton getInstance(){
+
+        if(instance == null){
+            instance = new Singleton();
+        }
+
+        return instance;
+    }
+
+}
+
+// Main
+public class Main {
+public static void main(String[] args){
+
+        Singleton s1 = Singleton.getInstance();
+        Singleton s2 = Singleton.getInstance();
+
+        System.out.println(s1 == s2);  // true (same object)
+    }
+
+}

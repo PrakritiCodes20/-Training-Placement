@@ -1,0 +1,12 @@
+// 25/02/2026 : Questions
+// 1) Memory mananagement in c
+// 2) Different types of scope variable
+// 3) Difference b/w static and auto
+// 4) demonstrate the static Porgram
+// We discuss static  , auto , register scope (we use in loop), extern scope (It is used to access global into another file , generally it perform communication), 
+// 5) difference b/w global and extern
+// 6) DIFFERENCE b/w call by value and call by reference 
+// 7) Recursion we proper example
+// 8) infix , prefix and postfix and also tells its relevance
+// Task :-
+// Coversion of infix to postfix
